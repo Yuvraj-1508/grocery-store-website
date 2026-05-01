@@ -1,0 +1,105 @@
+# GreenCart Project - Technology Stack and Components
+
+## 1. Technology Stack
+
+### Frontend (Client-Side)
+- **Framework:** React.js (v19)
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS (v4)
+- **Icons:** Lucide React
+- **Routing:** React Router DOM (v7)
+- **State Management:** Context API (AppContext)
+- **HTTP Client:** Axios
+- **Notifications:** React Hot Toast
+- **Deployment Ready:** Vercel
+
+### Backend (Server-Side)
+- **Runtime Environment:** Node.js
+- **Framework:** Express.js
+- **Database:** MongoDB (via Mongoose ODM)
+- **Authentication:** JSON Web Token (JWT) & Bcryptjs
+- **Media Storage:** Cloudinary (for Product Images)
+- **Payment Gateway:** Stripe
+- **Middleware:** 
+  - Multer (File Handling)
+  - CORS (Cross-Origin Resource Sharing)
+  - Cookie Parser
+  - Dotenv (Environment Variables)
+
+---
+
+## 2. Project Panels & Components
+
+### A. User Panel (Frontend)
+The primary interface for customers to browse products and place orders.
+- **Key Components:**
+  - **Navbar:** Navigation and user account access.
+  - **Footer:** Links and newsletter subscription.
+  - **Home Page:** Features Banners, Category listings, and Best Sellers.
+  - **All Products:** Grid view of all available items.
+  - **Categories:** Filtered view by product type.
+  - **Product Details:** Detailed information, description, and "Add to Cart".
+  - **Cart:** Shopping bag management and checkout flow.
+  - **Add Address:** Shipping details capture.
+  - **My Orders:** History of previous purchases.
+  - **Track Order:** Real-time tracking of current orders.
+  - **Contact Us:** Support form.
+  - **Product Card:** Reusable card for product display.
+
+### B. Admin/Seller Panel
+The control center for managing the store, products, and users.
+- **Key Components:**
+  - **Seller Layout:** Sidebar and header for admin navigation.
+  - **Seller Login:** Secure access for administrators.
+  - **Dashboard:** Overview of sales, orders, and products.
+  - **Add Product:** Form to upload new items (integration with Cloudinary).
+  - **Edit Product:** Update existing product information.
+  - **Product List:** Data table for viewing and deleting products.
+  - **Orders Management:** Process user orders and update status.
+  - **Delivery Boy Management:** Assign and track delivery personnel.
+  - **User Problems:** Monitor and respond to customer queries.
+
+### C. Delivery Boy Panel
+Dedicated interface for delivery partners to manage their assignments.
+- **Key Components:**
+  - **Delivery Boy Layout:** Mobile-friendly dashboard wrapper.
+  - **Delivery Boy Login:** Authentication for delivery staff.
+  - **Dashboard:** View newly assigned and pending deliveries.
+  - **Product/Order Detail:** Specifics of the order to be delivered (location, customer info).
+  - **Profile:** Manage personal information and active status.
+
+---
+
+## 3. Core Features
+1. **End-to-End E-commerce:** Browsing, Cart, Checkout, and Payment.
+2. **Role-Based Access:** Distinct logins and permissions for Users, Admins, and Delivery staff.
+3. **Real-Time Notifications:** Dynamic feedback using React Hot Toast.
+4. **Image Management:** Automated upload/retrieval via Cloudinary.
+5. **Secure Payments:** Full Stripe integration for credit/debit cards.
+6. **Order Tracking:** Functional status updates across all three panels.
+
+General Components (12)
+These are shared UI elements and utility components:
+
+Navbar, Footer, Loading, Login (User Modal)
+ProductCard, BestSeller, Categories, MainBanner, BottomBanner, NewsLetter
+SellerLogin, DeliveryBoyLogin
+
+
+User Panel Pages (9)
+The core pages used by customers:
+
+Home, AllProducts, ProductCategory, ProductDetails, Cart, AddAddress, MyOrders, TrackOrder, ContactUs
+
+
+Seller Panel Pages (8)
+Admin/Seller specific pages:
+
+SellerLayout, SellerLogin, SellerDashboard, AddProduct, EditProduct, ProductList, OrdersManagement, DeliveryBoyManagement, UserProblems 
+
+Delivery Boy Panel Components (4)
+Pages used by the delivery staff:
+
+DeliveryBoyLayout, Dashbord, ProductDetail (Order info), DeliveryBoyProfile
+
+total 33 components used
